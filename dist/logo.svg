@@ -1,0 +1,31 @@
+<svg width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient for freshness -->
+    <linearGradient id="gradGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#22c55e; stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4ade80; stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer circle -->
+  <circle cx="120" cy="120" r="100" fill="#ecfdf5" />
+
+  <!-- Balance line -->
+  <line x1="60" y1="120" x2="180" y2="120" stroke="#065f46" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Left leaf -->
+  <path d="M85 120 C 60 90, 60 150, 85 120 Z" fill="url(#gradGreen)" />
+
+  <!-- Right leaf -->
+  <path d="M155 120 C 180 90, 180 150, 155 120 Z" fill="url(#gradGreen)" />
+
+  <!-- Center circle (balance point) -->
+  <circle cx="120" cy="120" r="10" fill="#065f46" />
+
+  <!-- Text -->
+  <text x="50%" y="200" text-anchor="middle"
+        font-size="28" font-family="Arial, sans-serif"
+        fill="#065f46" font-weight="600">
+    NutriBalance
+  </text>
+</svg>
